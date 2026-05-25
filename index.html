@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro - Agrinho 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        🌱 EcoAgro
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#painel">Painel</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-text">
+
+        <h1>
+            Agro Forte,<br>
+            Futuro Sustentável
+        </h1>
+
+        <p>
+            Equilíbrio entre produção agrícola e preservação do meio ambiente.
+        </p>
+
+        <button onclick="explorarProjeto()">
+            Explorar Projeto
+        </button>
+
+    </div>
+</section>
+
+<section class="sobre" id="sobre">
+
+    <h2>Sobre o EcoAgro</h2>
+
+    <p>
+        O EcoAgro é um projeto criado para mostrar como a tecnologia
+        pode ajudar no campo, incentivando práticas sustentáveis,
+        economia de água, energia limpa e preservação da natureza.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>💧 Economia de Água</h3>
+            <p>
+                Irrigação inteligente reduz desperdícios.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌳 Preservação Ambiental</h3>
+            <p>
+                Produzir sem destruir a natureza.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>☀️ Energia Sustentável</h3>
+            <p>
+                Incentivo ao uso de energia limpa.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="painel" id="painel">
+
+    <h2>Painel Inteligente EcoAgro</h2>
+
+    <div class="painel-box">
+
+        <div class="box">
+            <h3>Irrigação</h3>
+
+            <p id="status">
+                Desligada
+            </p>
+
+            <button onclick="ligarIrrigacao()">
+                Ligar Irrigação
+            </button>
+        </div>
+
+        <div class="box">
+            <h3>Clima da Fazenda</h3>
+
+            <p id="clima">
+                ☀️ Ensolarado
+            </p>
+
+            <button onclick="trocarClima()">
+                Atualizar Clima
+            </button>
+        </div>
+
+        <div class="box">
+            <h3>Economia de Água</h3>
+
+            <p id="agua">
+                0 Litros Economizados
+            </p>
+
+            <button onclick="economizarAgua()">
+                Economizar
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="sustentabilidade">
+
+    <h2>Nível Sustentável</h2>
+
+    <div class="barra">
+        <div id="progresso"></div>
+    </div>
+
+    <button onclick="melhorarNivel()">
+        Melhorar Sustentabilidade
+    </button>
+
+</section>
+
+<section class="quiz" id="quiz">
+
+    <h2>Quiz Sustentável</h2>
+
+    <p>
+        Qual atitude ajuda o meio ambiente?
+    </p>
+
+    <button onclick="respostaCerta()">
+        Economizar Água
+    </button>
+
+    <button onclick="respostaErrada()">
+        Desmatar Florestas
+    </button>
+
+    <p id="resultado"></p>
+
+</section>
+
+<footer>
+    Projeto Agrinho 2026 | EcoAgro 🌱
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
